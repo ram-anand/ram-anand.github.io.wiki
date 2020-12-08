@@ -7,12 +7,13 @@ Welcome to the ram-anand.github.io wiki!
 represent amounts of things (e.g. the number of trees in a forest). 
 Types of quantitative variables include:
 
-### Continuous (a.k.a ratio variables): represent measures and can usually be divided into units smaller than one (e.g. 0.75 grams).
-### Discrete (a.k.a integer variables): represent counts and usually can’t be divided into units smaller than one (e.g. 1 tree).
+### Continuous (a.k.a ratio variables)
+represents measures and can usually be divided into units smaller than one (e.g. 0.75 grams).
+### Discrete (a.k.a integer variables)
+represent counts and usually can’t be divided into units smaller than one (e.g. 1 tree).
 
-## Qualitative Variables
-
-### Categorical variables represent groupings of things (e.g. the different tree species in a forest). Types of categorical variables include:
+## Qualitative Variables or Categorical variables 
+represents groupings of things (e.g. the different tree species in a forest). Types of categorical variables include:
 
 ### Ordinal: represent data with an order (e.g. rankings).
 ### Nominal: represent group names (e.g. brands or species names).
